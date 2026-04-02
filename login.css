@@ -1,40 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Outfit', sans-serif;
+}
+
 body {
-  background-color: rgba(109, 124, 152, 0.466);
-  font-family: sans-serif;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-top: 110px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
 }
+
+main {
+    width: 100%;
+    max-width: 450px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    border-radius: 28px;
+    padding: 50px 40px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
 form {
-  background-color: white;
-  height: 400px;
-  width: 400px;
-  padding: 10px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
 }
-form input {
-  width: 370px;
-  height: 30px;
-  border: 1px solid #00295ca7;
-  border-radius: 10px;
-  margin-top: 20px;
-  padding-left: 10px;
+
+img {
+    margin-bottom: 40px;
+    max-width: 200px;
+    transition: transform 0.3s ease;
 }
-form button {
-  margin-top: 20px;
-  width: 150px;
-  height: 40px;
-  background-color: #00295ce7;
-  color: white;
-  border-radius: 10px;
-  border: none;
-  cursor: pointer;
+
+img:hover {
+    transform: scale(1.05);
 }
-form button:hover {
-  background-color: #00295ca7;
-  cursor: pointer;
+
+input {
+    width: 100%;
+    height: 50px;
+    padding: 0 20px;
+    margin-bottom: 20px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    background: white;
+    font-size: 15px;
+    color: #1e293b;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #1d9bf0;
+    box-shadow: 0 0 0 4px rgba(29, 155, 240, 0.1);
+}
+
+button {
+    width: 100%;
+    height: 50px;
+    background: #002A5C;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 12px rgba(0, 42, 92, 0.2);
+}
+
+button:hover {
+    background: #1d9bf0;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(29, 155, 240, 0.3);
+}
+
+button:active {
+    transform: translateY(0);
 }
